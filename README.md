@@ -23,7 +23,7 @@ To run this project, you'll need the following:
 1. Clone this repository to your local machine:
 
 ```shell
-   git clone https://github.com/shukur-alom/Spam_mail_detector_using_ML.git
+   git clone https://github.com/Chandrikaa-18/Spam-Mail-Detection-Using-ML.git
 ```
 
 2. Install the required Python libraries using pip:
